@@ -1,0 +1,743 @@
+{
+  "version": "1.0.0",
+  "fuente": "CMF Chile — XBRL (taxonomías cl-ci / cl-hb / ifrs-full)",
+  "validado_en": [
+    "Falabella 2024-12 — conglomerado con banco (balance reconciliado al peso)",
+    "CMPC 2024-12 — industrial por función",
+    "Enel Chile 2024-12 — utility por naturaleza"
+  ],
+  "notas": {
+    "capas": "3 capas: primitivos (siempre del XBRL), subtotales (preferir reportado, derivar como fallback, guardar procedencia), indicadores (siempre calculados, nunca reportados → comparabilidad).",
+    "cobertura": "Medir contra el conjunto APLICABLE por arquetipo, no contra el total plano. Un concepto ausente por arquetipo es N/A esperado, no un hueco.",
+    "namespaces": "cl-ci suele espejar ifrs-full (cl-ci:ActivosME == ifrs-full:Assets). Buscar el espejo antes de dar un concepto por ausente.",
+    "escala": "XBRL en pesos aunque el estado esté en miles. UPA puede venir con escala/unidad anómala."
+  },
+  "arquetipos": {
+    "tiene_bloque_bancario": {
+      "deteccion": "presencia del qname cl-hb:TotalActivosServiciosBancarios",
+      "efecto": "aplican los primitivos *_bancarios / *_no_bancarios; activo_total = no_bancarios + bancarios; los ratios de clasificación (razón corriente, etc.) se interpretan sobre el bloque NO bancario."
+    },
+    "presentacion_resultado": {
+      "valores": [
+        "funcion",
+        "naturaleza"
+      ],
+      "deteccion": "'funcion' si existe ifrs-full:GrossProfit; si no, 'naturaleza'.",
+      "efecto": "en 'naturaleza' no hay costo_ventas ni ganancia_bruta; por el grafo `requiere`, quedan N/A: margen_bruto, ganancia_bruta, rotacion_inventarios, dias_inventario, dpo, ciclo_conversion_efectivo."
+    }
+  },
+  "primitivos": [
+    {
+      "clave": "activos_totales",
+      "nombre": "Activos totales",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:Assets"
+      ]
+    },
+    {
+      "clave": "activos_corrientes",
+      "nombre": "Activos corrientes",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:CurrentAssets"
+      ]
+    },
+    {
+      "clave": "activos_no_corrientes",
+      "nombre": "Activos no corrientes",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:NoncurrentAssets"
+      ]
+    },
+    {
+      "clave": "efectivo_equivalentes",
+      "nombre": "Efectivo y equivalentes",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:CashAndCashEquivalents"
+      ]
+    },
+    {
+      "clave": "inventarios",
+      "nombre": "Inventarios",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:Inventories"
+      ]
+    },
+    {
+      "clave": "cuentas_por_cobrar",
+      "nombre": "Cuentas por cobrar comerciales",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:TradeAndOtherCurrentReceivables",
+        "ifrs-full:CurrentTradeReceivables"
+      ]
+    },
+    {
+      "clave": "pasivos_totales",
+      "nombre": "Pasivos totales",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:Liabilities"
+      ]
+    },
+    {
+      "clave": "pasivos_corrientes",
+      "nombre": "Pasivos corrientes",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:CurrentLiabilities"
+      ]
+    },
+    {
+      "clave": "pasivos_no_corrientes",
+      "nombre": "Pasivos no corrientes",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:NoncurrentLiabilities"
+      ]
+    },
+    {
+      "clave": "cuentas_por_pagar",
+      "nombre": "Cuentas por pagar comerciales",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:TradeAndOtherCurrentPayables",
+        "ifrs-full:CurrentTradePayables"
+      ]
+    },
+    {
+      "clave": "deuda_fin_corriente",
+      "nombre": "Deuda financiera corriente",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings",
+        "ifrs-full:ShorttermBorrowings",
+        "ifrs-full:OtherCurrentFinancialLiabilities",
+        "ifrs-full:CurrentBorrowings"
+      ],
+      "nota": "Validado en Falabella/CMPC/Enel. NO usar ifrs-full:OtherFinancialLiabilities: es el TOTAL, no la línea corriente."
+    },
+    {
+      "clave": "deuda_fin_no_corriente",
+      "nombre": "Deuda financiera no corriente",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:OtherNoncurrentFinancialLiabilities",
+        "ifrs-full:NoncurrentBorrowings",
+        "ifrs-full:LongtermBorrowings"
+      ],
+      "nota": "Varía por empresa: OtherNoncurrentFinancialLiabilities (Falabella/Enel) o LongtermBorrowings (CMPC). Multi-candidato."
+    },
+    {
+      "clave": "patrimonio_total",
+      "nombre": "Patrimonio total",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:Equity"
+      ]
+    },
+    {
+      "clave": "patrimonio_controladora",
+      "nombre": "Patrimonio atribuible a la controladora",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "ifrs-full:EquityAttributableToOwnersOfParent"
+      ]
+    },
+    {
+      "clave": "activos_no_bancarios",
+      "nombre": "Total activos negocios no bancarios",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "cl-hb:TotalActivosNegociosNoBancarios"
+      ],
+      "nota": "Solo conglomerados con banco. == activos_corrientes + activos_no_corrientes."
+    },
+    {
+      "clave": "activos_bancarios",
+      "nombre": "Total activos servicios bancarios",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "cl-hb:TotalActivosServiciosBancarios"
+      ],
+      "nota": "Solo conglomerados con banco."
+    },
+    {
+      "clave": "pasivos_no_bancarios",
+      "nombre": "Total pasivos negocios no bancarios",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "cl-hb:TotalPasivosNegociosNoBancarios"
+      ],
+      "nota": "Solo conglomerados con banco."
+    },
+    {
+      "clave": "pasivos_bancarios",
+      "nombre": "Total pasivos servicios bancarios",
+      "estado": "balance",
+      "periodo": "instant",
+      "qnames": [
+        "cl-hb:TotalPasivosServiciosBancarios"
+      ],
+      "nota": "Solo conglomerados con banco."
+    },
+    {
+      "clave": "ingresos",
+      "nombre": "Ingresos de actividades ordinarias",
+      "estado": "resultados",
+      "periodo": "duration",
+      "qnames": [
+        "ifrs-full:Revenue"
+      ]
+    },
+    {
+      "clave": "costo_ventas",
+      "nombre": "Costo de ventas",
+      "estado": "resultados",
+      "periodo": "duration",
+      "qnames": [
+        "ifrs-full:CostOfSales"
+      ],
+      "nota": "Solo en presentación POR FUNCIÓN. Ausente por NATURALEZA (Enel). Ver arquetipos.presentacion_resultado."
+    },
+    {
+      "clave": "costos_financieros",
+      "nombre": "Costos financieros",
+      "estado": "resultados",
+      "periodo": "duration",
+      "qnames": [
+        "ifrs-full:FinanceCosts"
+      ]
+    },
+    {
+      "clave": "ingresos_financieros",
+      "nombre": "Ingresos financieros",
+      "estado": "resultados",
+      "periodo": "duration",
+      "qnames": [
+        "ifrs-full:FinanceIncome",
+        "ifrs-full:RevenueFromInterest"
+      ],
+      "nota": "Opcional; afina la reconstrucción de EBIT."
+    },
+    {
+      "clave": "impuesto_ganancias",
+      "nombre": "Impuesto a las ganancias",
+      "estado": "resultados",
+      "periodo": "duration",
+      "qnames": [
+        "ifrs-full:IncomeTaxExpenseContinuingOperations"
+      ]
+    },
+    {
+      "clave": "ganancia_del_ejercicio",
+      "nombre": "Ganancia (pérdida) del ejercicio",
+      "estado": "resultados",
+      "periodo": "duration",
+      "qnames": [
+        "ifrs-full:ProfitLoss"
+      ]
+    },
+    {
+      "clave": "ganancia_controladora",
+      "nombre": "Ganancia atribuible a la controladora",
+      "estado": "resultados",
+      "periodo": "duration",
+      "qnames": [
+        "ifrs-full:ProfitLossAttributableToOwnersOfParent"
+      ]
+    },
+    {
+      "clave": "depreciacion_amortizacion",
+      "nombre": "Depreciación y amortización",
+      "estado": "resultados",
+      "periodo": "duration",
+      "qnames": [
+        "ifrs-full:DepreciationAndAmortisationExpense"
+      ],
+      "nota": "A veces solo en flujos/notas. Sin este dato, EBITDA queda indisponible."
+    },
+    {
+      "clave": "upa_basica",
+      "nombre": "Utilidad por acción (básica)",
+      "estado": "resultados",
+      "periodo": "duration",
+      "qnames": [
+        "ifrs-full:BasicEarningsLossPerShare"
+      ],
+      "nota": "OJO ESCALA: en Falabella salió 0.1920 con unidad 'shares' (≈192 $/acción). Normalizar antes del PER."
+    },
+    {
+      "clave": "flujo_operacional",
+      "nombre": "Flujo de la operación (CFO)",
+      "estado": "flujos",
+      "periodo": "duration",
+      "qnames": [
+        "ifrs-full:CashFlowsFromUsedInOperatingActivities"
+      ]
+    },
+    {
+      "clave": "flujo_inversion",
+      "nombre": "Flujo de inversión",
+      "estado": "flujos",
+      "periodo": "duration",
+      "qnames": [
+        "ifrs-full:CashFlowsFromUsedInInvestingActivities"
+      ]
+    }
+  ],
+  "subtotales": [
+    {
+      "clave": "ganancia_bruta",
+      "nombre": "Ganancia bruta",
+      "estado": "resultados",
+      "periodo": "duration",
+      "estrategia": "directo_o_derivado",
+      "qnames": [
+        "ifrs-full:GrossProfit"
+      ],
+      "derivacion": "ingresos - costo_ventas",
+      "requiere": [
+        "costo_ventas",
+        "ingresos"
+      ],
+      "latex": "\\text{Ingresos} - \\text{Costo de ventas}",
+      "nota": "N/A por NATURALEZA: sin GrossProfit y sin costo_ventas, tampoco se puede derivar."
+    },
+    {
+      "clave": "ebit",
+      "nombre": "Resultado operacional (EBIT)",
+      "estado": "resultados",
+      "periodo": "duration",
+      "estrategia": "directo_o_derivado",
+      "qnames": [
+        "ifrs-full:ProfitLossFromOperatingActivities"
+      ],
+      "derivacion": "ganancia_del_ejercicio + impuesto_ganancias + costos_financieros - ingresos_financieros",
+      "requiere": [
+        "costos_financieros",
+        "ganancia_del_ejercicio",
+        "impuesto_ganancias",
+        "ingresos_financieros"
+      ],
+      "latex": "U_{neta} + \\text{Impuesto} + \\text{Costos fin.} - \\text{Ingresos fin.}",
+      "nota": "Preferir el tag reportado. Reconstrucción aproximada (en Falabella desviaba ~18%): usarla solo como fallback."
+    },
+    {
+      "clave": "deuda_financiera_total",
+      "nombre": "Deuda financiera total",
+      "estado": "balance",
+      "periodo": "instant",
+      "estrategia": "derivado",
+      "qnames": [],
+      "derivacion": "deuda_fin_corriente + deuda_fin_no_corriente",
+      "requiere": [
+        "deuda_fin_corriente",
+        "deuda_fin_no_corriente"
+      ],
+      "latex": "\\text{Deuda fin. corriente} + \\text{Deuda fin. no corriente}",
+      "nota": "Siempre derivado: no hay un único tag IFRS."
+    },
+    {
+      "clave": "deuda_financiera_neta",
+      "nombre": "Deuda financiera neta",
+      "estado": "balance",
+      "periodo": "instant",
+      "estrategia": "derivado",
+      "qnames": [],
+      "derivacion": "deuda_financiera_total - efectivo_equivalentes",
+      "requiere": [
+        "deuda_financiera_total",
+        "efectivo_equivalentes"
+      ],
+      "latex": "\\text{Deuda financiera total} - \\text{Efectivo}"
+    },
+    {
+      "clave": "ebitda",
+      "nombre": "EBITDA",
+      "estado": "resultados",
+      "periodo": "duration",
+      "estrategia": "derivado",
+      "qnames": [],
+      "derivacion": "ebit + depreciacion_amortizacion",
+      "requiere": [
+        "depreciacion_amortizacion",
+        "ebit"
+      ],
+      "latex": "\\text{EBIT} + \\text{Depreciación y amortización}",
+      "nota": "Indisponible si falta depreciacion_amortizacion. No inventar cero."
+    }
+  ],
+  "indicadores": [
+    {
+      "clave": "razon_corriente",
+      "nombre": "Razón corriente",
+      "familia": "liquidez",
+      "expresion": "activos_corrientes / pasivos_corrientes",
+      "requiere": [
+        "activos_corrientes",
+        "pasivos_corrientes"
+      ],
+      "latex": "\\dfrac{\\text{Activos corrientes}}{\\text{Pasivos corrientes}}",
+      "dependencia": "fundamental",
+      "descripcion": "Mide si la empresa puede pagar sus deudas de corto plazo con sus activos de corto plazo. Sobre 1, los activos corrientes cubren los pasivos corrientes; muy alto puede indicar recursos ociosos."
+    },
+    {
+      "clave": "prueba_acida",
+      "nombre": "Prueba ácida",
+      "familia": "liquidez",
+      "expresion": "(activos_corrientes - inventarios) / pasivos_corrientes",
+      "requiere": [
+        "activos_corrientes",
+        "inventarios",
+        "pasivos_corrientes"
+      ],
+      "latex": "\\dfrac{\\text{Activos corrientes} - \\text{Inventarios}}{\\text{Pasivos corrientes}}",
+      "dependencia": "fundamental",
+      "descripcion": "Como la razón corriente pero sin contar inventarios, los activos más difíciles de liquidar rápido. Es una prueba de liquidez más exigente.",
+      "nota": "Variante elegida: restar inventarios."
+    },
+    {
+      "clave": "razon_efectivo",
+      "nombre": "Razón de efectivo",
+      "familia": "liquidez",
+      "expresion": "efectivo_equivalentes / pasivos_corrientes",
+      "requiere": [
+        "efectivo_equivalentes",
+        "pasivos_corrientes"
+      ],
+      "latex": "\\dfrac{\\text{Efectivo y equivalentes}}{\\text{Pasivos corrientes}}",
+      "dependencia": "fundamental",
+      "descripcion": "La versión más estricta de liquidez: cuánto de la deuda de corto plazo se cubre solo con caja y equivalentes, sin depender de cobrar o vender nada."
+    },
+    {
+      "clave": "razon_endeudamiento",
+      "nombre": "Razón de endeudamiento",
+      "familia": "endeudamiento",
+      "expresion": "pasivos_totales / activos_totales",
+      "requiere": [
+        "activos_totales",
+        "pasivos_totales"
+      ],
+      "latex": "\\dfrac{\\text{Pasivos totales}}{\\text{Activos totales}}",
+      "dependencia": "fundamental",
+      "descripcion": "Qué proporción de los activos está financiada con deuda. Más alto significa mayor dependencia de acreedores y menos colchón patrimonial."
+    },
+    {
+      "clave": "deuda_patrimonio",
+      "nombre": "Deuda / Patrimonio",
+      "familia": "endeudamiento",
+      "expresion": "pasivos_totales / patrimonio_total",
+      "requiere": [
+        "pasivos_totales",
+        "patrimonio_total"
+      ],
+      "latex": "\\dfrac{\\text{Pasivos totales}}{\\text{Patrimonio total}}",
+      "dependencia": "fundamental",
+      "descripcion": "Compara todo lo que la empresa debe con lo que aportan los dueños. Un valor alto amplifica tanto las ganancias como los riesgos.",
+      "nota": "Usa pasivos totales; ver leverage_financiero."
+    },
+    {
+      "clave": "leverage_financiero",
+      "nombre": "Leverage financiero",
+      "familia": "endeudamiento",
+      "expresion": "deuda_financiera_total / patrimonio_total",
+      "requiere": [
+        "deuda_financiera_total",
+        "patrimonio_total"
+      ],
+      "latex": "\\dfrac{\\text{Deuda financiera total}}{\\text{Patrimonio total}}",
+      "dependencia": "fundamental",
+      "descripcion": "Como deuda/patrimonio pero contando solo la deuda financiera (bancos, bonos), no proveedores. Aísla el endeudamiento con costo de interés."
+    },
+    {
+      "clave": "deuda_ebitda",
+      "nombre": "Deuda neta / EBITDA",
+      "familia": "endeudamiento",
+      "expresion": "deuda_financiera_neta / ebitda",
+      "requiere": [
+        "deuda_financiera_neta",
+        "ebitda"
+      ],
+      "latex": "\\dfrac{\\text{Deuda financiera neta}}{\\text{EBITDA}}",
+      "dependencia": "fundamental",
+      "descripcion": "Cuántos años de generación de caja operativa (EBITDA) tomaría pagar la deuda financiera neta. La medida que más miran bancos y clasificadoras.",
+      "nota": "N/A si falta EBITDA (D&A)."
+    },
+    {
+      "clave": "cobertura_intereses",
+      "nombre": "Cobertura de intereses",
+      "familia": "endeudamiento",
+      "expresion": "ebit / costos_financieros",
+      "requiere": [
+        "costos_financieros",
+        "ebit"
+      ],
+      "latex": "\\dfrac{\\text{EBIT}}{\\text{Costos financieros}}",
+      "dependencia": "fundamental",
+      "descripcion": "Cuántas veces las ganancias operativas alcanzan para pagar los intereses de la deuda. Bajo 1, no genera lo suficiente para cubrirlos."
+    },
+    {
+      "clave": "margen_bruto",
+      "nombre": "Margen bruto",
+      "familia": "rentabilidad",
+      "expresion": "ganancia_bruta / ingresos",
+      "requiere": [
+        "ganancia_bruta",
+        "ingresos"
+      ],
+      "latex": "\\dfrac{\\text{Ganancia bruta}}{\\text{Ingresos}}",
+      "dependencia": "fundamental",
+      "descripcion": "De cada peso vendido, cuánto queda tras el costo directo de lo vendido. Refleja poder de precio y eficiencia productiva.",
+      "nota": "N/A por NATURALEZA (sin ganancia bruta)."
+    },
+    {
+      "clave": "margen_operacional",
+      "nombre": "Margen operacional",
+      "familia": "rentabilidad",
+      "expresion": "ebit / ingresos",
+      "requiere": [
+        "ebit",
+        "ingresos"
+      ],
+      "latex": "\\dfrac{\\text{EBIT}}{\\text{Ingresos}}",
+      "dependencia": "fundamental",
+      "descripcion": "De cada peso vendido, cuánto queda tras los costos y gastos de operar, antes de intereses e impuestos. Mide la rentabilidad del negocio en sí."
+    },
+    {
+      "clave": "margen_neto",
+      "nombre": "Margen neto",
+      "familia": "rentabilidad",
+      "expresion": "ganancia_del_ejercicio / ingresos",
+      "requiere": [
+        "ganancia_del_ejercicio",
+        "ingresos"
+      ],
+      "latex": "\\dfrac{\\text{Ganancia del ejercicio}}{\\text{Ingresos}}",
+      "dependencia": "fundamental",
+      "descripcion": "De cada peso vendido, cuánto termina como utilidad final, después de todo: costos, gastos, intereses e impuestos."
+    },
+    {
+      "clave": "margen_ebitda",
+      "nombre": "Margen EBITDA",
+      "familia": "rentabilidad",
+      "expresion": "ebitda / ingresos",
+      "requiere": [
+        "ebitda",
+        "ingresos"
+      ],
+      "latex": "\\dfrac{\\text{EBITDA}}{\\text{Ingresos}}",
+      "dependencia": "fundamental",
+      "descripcion": "Rentabilidad operativa antes de descontar depreciación y amortización. Aproxima la caja que genera la operación por cada peso vendido."
+    },
+    {
+      "clave": "roa",
+      "nombre": "ROA — retorno sobre activos",
+      "familia": "rentabilidad",
+      "expresion": "ganancia_del_ejercicio / activos_totales",
+      "requiere": [
+        "activos_totales",
+        "ganancia_del_ejercicio"
+      ],
+      "latex": "\\dfrac{\\text{Ganancia del ejercicio}}{\\text{Activos totales}}",
+      "dependencia": "fundamental",
+      "promedioSaldo": true,
+      "descripcion": "Cuánta utilidad genera por cada peso de activos que posee. Mide qué tan bien usa sus recursos para producir ganancias.",
+      "nota": "Idealmente activos promedio; v1 cierre."
+    },
+    {
+      "clave": "roe",
+      "nombre": "ROE — retorno sobre patrimonio",
+      "familia": "rentabilidad",
+      "expresion": "ganancia_controladora / patrimonio_controladora",
+      "requiere": [
+        "ganancia_controladora",
+        "patrimonio_controladora"
+      ],
+      "latex": "\\dfrac{\\text{Ganancia}_{\\text{controladora}}}{\\text{Patrimonio}_{\\text{controladora}}}",
+      "dependencia": "fundamental",
+      "promedioSaldo": true,
+      "descripcion": "Cuánta utilidad genera por cada peso que aportaron los dueños. Es el retorno del accionista, a comparar con lo que exigiría por su capital.",
+      "nota": "Emparejar controladora con controladora."
+    },
+    {
+      "clave": "roic",
+      "nombre": "ROIC — retorno sobre capital invertido",
+      "familia": "retorno_capital",
+      "expresion": "ebit * (1 - impuesto_ganancias / (ganancia_del_ejercicio + impuesto_ganancias)) / (deuda_financiera_total + patrimonio_total)",
+      "requiere": [
+        "deuda_financiera_total",
+        "ebit",
+        "ganancia_del_ejercicio",
+        "impuesto_ganancias",
+        "patrimonio_total"
+      ],
+      "latex": "\\dfrac{\\text{EBIT} \\cdot (1 - t)}{\\text{Deuda fin.} + \\text{Patrimonio}}",
+      "dependencia": "fundamental",
+      "promedioSaldo": true,
+      "descripcion": "Retorno sobre el capital total invertido (deuda + patrimonio), ajustado por impuestos. Indica si la empresa crea valor por sobre el costo de su capital.",
+      "nota": "Definición elegida: NOPAT = EBIT·(1−t); capital = deuda fin. + patrimonio."
+    },
+    {
+      "clave": "rotacion_inventarios",
+      "nombre": "Rotación de inventarios",
+      "familia": "eficiencia",
+      "expresion": "costo_ventas / inventarios",
+      "requiere": [
+        "costo_ventas",
+        "inventarios"
+      ],
+      "latex": "\\dfrac{\\text{Costo de ventas}}{\\text{Inventarios}}",
+      "dependencia": "fundamental",
+      "promedioSaldo": true,
+      "descripcion": "Cuántas veces al año vende y repone su inventario. Más alto sugiere operación ágil; muy bajo, mercadería estancada.",
+      "nota": "N/A por NATURALEZA (sin costo_ventas)."
+    },
+    {
+      "clave": "dias_inventario",
+      "nombre": "Días de inventario",
+      "familia": "eficiencia",
+      "expresion": "365 / rotacion_inventarios",
+      "requiere": [
+        "rotacion_inventarios"
+      ],
+      "latex": "\\dfrac{365}{\\text{Rotación de inventarios}}",
+      "dependencia": "fundamental",
+      "descripcion": "En promedio, cuántos días tarda el inventario en venderse. Es la rotación expresada en días; menos es mejor.",
+      "nota": "Ajustar 365 → días del período si es trimestral."
+    },
+    {
+      "clave": "dso",
+      "nombre": "Días de cobro (DSO)",
+      "familia": "eficiencia",
+      "expresion": "365 * cuentas_por_cobrar / ingresos",
+      "requiere": [
+        "cuentas_por_cobrar",
+        "ingresos"
+      ],
+      "latex": "\\dfrac{\\text{Cuentas por cobrar}}{\\text{Ingresos}} \\times 365",
+      "dependencia": "fundamental",
+      "promedioSaldo": true,
+      "descripcion": "Días promedio que tarda en cobrar a sus clientes tras una venta. Más días es más plata inmovilizada en cuentas por cobrar."
+    },
+    {
+      "clave": "dpo",
+      "nombre": "Días de pago (DPO)",
+      "familia": "eficiencia",
+      "expresion": "365 * cuentas_por_pagar / costo_ventas",
+      "requiere": [
+        "costo_ventas",
+        "cuentas_por_pagar"
+      ],
+      "latex": "\\dfrac{\\text{Cuentas por pagar}}{\\text{Costo de ventas}} \\times 365",
+      "dependencia": "fundamental",
+      "promedioSaldo": true,
+      "descripcion": "Días promedio que tarda en pagar a proveedores. Más días mejora la caja, pero muy alto puede tensar la relación con ellos.",
+      "nota": "N/A por NATURALEZA (sin costo_ventas)."
+    },
+    {
+      "clave": "ciclo_conversion_efectivo",
+      "nombre": "Ciclo de conversión de efectivo",
+      "familia": "eficiencia",
+      "expresion": "dias_inventario + dso - dpo",
+      "requiere": [
+        "dias_inventario",
+        "dpo",
+        "dso"
+      ],
+      "latex": "\\text{Días inv.} + \\text{DSO} - \\text{DPO}",
+      "dependencia": "fundamental",
+      "descripcion": "Días netos entre pagar por producir y cobrar por vender. Más corto significa menos capital de trabajo atado."
+    },
+    {
+      "clave": "rotacion_activos",
+      "nombre": "Rotación de activos",
+      "familia": "eficiencia",
+      "expresion": "ingresos / activos_totales",
+      "requiere": [
+        "activos_totales",
+        "ingresos"
+      ],
+      "latex": "\\dfrac{\\text{Ingresos}}{\\text{Activos totales}}",
+      "dependencia": "fundamental",
+      "promedioSaldo": true,
+      "descripcion": "Cuántos pesos de venta genera por cada peso de activos. Mide la eficiencia con que los activos producen ingresos."
+    },
+    {
+      "clave": "per",
+      "nombre": "PER — precio / utilidad",
+      "familia": "valoracion",
+      "expresion": "precio / upa_basica",
+      "requiere": [
+        "precio",
+        "upa_basica"
+      ],
+      "latex": "\\dfrac{\\text{Precio}}{\\text{UPA}}",
+      "dependencia": "precio",
+      "descripcion": "Cuántas veces la utilidad por acción está pagando el mercado por la acción. Alto puede indicar expectativas de crecimiento o sobrevaloración."
+    },
+    {
+      "clave": "p_valor_libro",
+      "nombre": "Precio / Valor libro (P/B)",
+      "familia": "valoracion",
+      "expresion": "precio / (patrimonio_controladora / acciones_en_circulacion)",
+      "requiere": [
+        "acciones_en_circulacion",
+        "patrimonio_controladora",
+        "precio"
+      ],
+      "latex": "\\dfrac{\\text{Precio}}{\\text{Patrimonio}_{ctrl} / \\text{N.º acciones}}",
+      "dependencia": "precio",
+      "descripcion": "Compara el precio de mercado con el valor contable del patrimonio por acción. Bajo 1, cotiza por debajo de su valor libro."
+    },
+    {
+      "clave": "ev_ebitda",
+      "nombre": "EV / EBITDA",
+      "familia": "valoracion",
+      "expresion": "(precio * acciones_en_circulacion + deuda_financiera_neta) / ebitda",
+      "requiere": [
+        "acciones_en_circulacion",
+        "deuda_financiera_neta",
+        "ebitda",
+        "precio"
+      ],
+      "latex": "\\dfrac{\\text{Capitalización} + \\text{Deuda fin. neta}}{\\text{EBITDA}}",
+      "dependencia": "precio",
+      "descripcion": "Valor total de la empresa (capitalización + deuda neta) en relación a su EBITDA. Múltiplo que neutraliza la estructura de deuda."
+    },
+    {
+      "clave": "dividend_yield",
+      "nombre": "Dividend yield",
+      "familia": "valoracion",
+      "expresion": "dividendo_por_accion / precio",
+      "requiere": [
+        "dividendo_por_accion",
+        "precio"
+      ],
+      "latex": "\\dfrac{\\text{Dividendo por acción}}{\\text{Precio}}",
+      "dependencia": "precio",
+      "descripcion": "Cuánto reparte en dividendos al año como porcentaje del precio. Es el retorno directo en efectivo para el accionista."
+    }
+  ]
+}

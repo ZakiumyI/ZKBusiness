@@ -1,0 +1,1689 @@
+{
+  "_comentario": "Misiones de temporada por modo (T1/T2/T3). 10 por modo. 5 niveles, escalado moderado.",
+  "T1": [
+    {
+      "clave": "t1_operaciones",
+      "tipo": "temporada",
+      "modo": "T1",
+      "nombre": "Activo",
+      "subtitulo": "Opera durante la temporada",
+      "metrica": "operaciones",
+      "icono": "t1_activo",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t1_activo"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t1_activo"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 10,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t1_activo"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 20,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t1_activo"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 40,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t1_activo"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t1_rendimiento",
+      "tipo": "temporada",
+      "modo": "T1",
+      "nombre": "Rentable",
+      "subtitulo": "Alcanza rendimiento (%)",
+      "metrica": "mejor_rendimiento",
+      "icono": "t1_rentable",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t1_rentable"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t1_rentable"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t1_rentable"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 10,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t1_rentable"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 20,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t1_rentable"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t1_empresas",
+      "tipo": "temporada",
+      "modo": "T1",
+      "nombre": "Explorador",
+      "subtitulo": "Opera empresas distintas",
+      "metrica": "empresas_distintas",
+      "icono": "t1_explorador",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t1_explorador"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 4,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t1_explorador"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 6,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t1_explorador"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 8,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t1_explorador"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t1_explorador"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t1_compras",
+      "tipo": "temporada",
+      "modo": "T1",
+      "nombre": "Comprador",
+      "subtitulo": "Realiza compras",
+      "metrica": "compras",
+      "icono": "t1_comprador",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t1_comprador"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t1_comprador"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 10,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t1_comprador"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 20,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t1_comprador"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 40,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t1_comprador"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t1_ventas_ok",
+      "tipo": "temporada",
+      "modo": "T1",
+      "nombre": "Estratega",
+      "subtitulo": "Cierra ventas con ganancia",
+      "metrica": "ventas_ganadoras",
+      "icono": "t1_estratega",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t1_estratega"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t1_estratega"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 6,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t1_estratega"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t1_estratega"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 25,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t1_estratega"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t1_valor",
+      "tipo": "temporada",
+      "modo": "T1",
+      "nombre": "Capital",
+      "subtitulo": "Haz crecer la cartera del evento",
+      "metrica": "cartera_valor_max",
+      "icono": "t1_capital",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1100000,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t1_capital"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 1300000,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t1_capital"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 1600000,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t1_capital"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 2000000,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t1_capital"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 3000000,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t1_capital"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t1_racha_ganadora",
+      "tipo": "temporada",
+      "modo": "T1",
+      "nombre": "En racha",
+      "subtitulo": "Encadena ventas con ganancia",
+      "metrica": "racha_ventas_ganadoras",
+      "icono": "t1_racha",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t1_racha"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t1_racha"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t1_racha"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 8,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t1_racha"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t1_racha"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t1_podio",
+      "tipo": "temporada",
+      "modo": "T1",
+      "nombre": "Podio",
+      "subtitulo": "Termina en el top 3 de la temporada",
+      "metrica": "podios_t1",
+      "icono": "t1_podio",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t1_podio"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t1_podio"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 4,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t1_podio"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 7,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t1_podio"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t1_podio"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t1_participa",
+      "tipo": "temporada",
+      "modo": "T1",
+      "nombre": "Constante",
+      "subtitulo": "Participa en temporadas de Inversión",
+      "metrica": "temporadas_t1",
+      "icono": "t1_constante",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t1_constante"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t1_constante"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 6,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t1_constante"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t1_constante"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 25,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t1_constante"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t1_puntaje",
+      "tipo": "temporada",
+      "modo": "T1",
+      "nombre": "Acumulador",
+      "subtitulo": "Junta puntos en modo Inversión",
+      "metrica": "puntaje_t1",
+      "icono": "t1_puntaje",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 500,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t1_puntaje"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 2000,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t1_puntaje"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 6000,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t1_puntaje"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 15000,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t1_puntaje"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 40000,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t1_puntaje"
+          }
+        }
+      ]
+    }
+  ],
+  "T2": [
+    {
+      "clave": "t2_participa",
+      "tipo": "temporada",
+      "modo": "T2",
+      "nombre": "Presente",
+      "subtitulo": "Participa en rondas de Adivinación",
+      "metrica": "torneos",
+      "icono": "t2_presente",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t2_presente"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t2_presente"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 6,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t2_presente"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t2_presente"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 25,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t2_presente"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t2_correctas",
+      "tipo": "temporada",
+      "modo": "T2",
+      "nombre": "Adivino",
+      "subtitulo": "Acierta el orden de empresas",
+      "metrica": "adivinanzas_correctas",
+      "icono": "t2_adivino",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t2_adivino"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 6,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t2_adivino"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 15,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t2_adivino"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 40,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t2_adivino"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 100,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t2_adivino"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t2_perfectas",
+      "tipo": "temporada",
+      "modo": "T2",
+      "nombre": "Vidente",
+      "subtitulo": "Acierta rondas perfectas",
+      "metrica": "adivinanzas_perfectas",
+      "icono": "t2_vidente",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t2_vidente"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t2_vidente"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t2_vidente"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t2_vidente"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 30,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t2_vidente"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t2_magnitud",
+      "tipo": "temporada",
+      "modo": "T2",
+      "nombre": "Preciso",
+      "subtitulo": "Acierta la magnitud",
+      "metrica": "adivinanzas_magnitud",
+      "icono": "t2_preciso",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t2_preciso"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 4,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t2_preciso"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 10,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t2_preciso"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 25,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t2_preciso"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 60,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t2_preciso"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t2_racha",
+      "tipo": "temporada",
+      "modo": "T2",
+      "nombre": "Imparable",
+      "subtitulo": "Acierta rondas seguidas de Adivinación",
+      "metrica": "racha_t2",
+      "icono": "t2_racha",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t2_racha"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t2_racha"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t2_racha"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 8,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t2_racha"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t2_racha"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t2_podio",
+      "tipo": "temporada",
+      "modo": "T2",
+      "nombre": "Podio",
+      "subtitulo": "Termina en el top 3 de una temporada",
+      "metrica": "podios_t2",
+      "icono": "t2_podio",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t2_podio"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t2_podio"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 4,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t2_podio"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 7,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t2_podio"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t2_podio"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t2_participa_sost",
+      "tipo": "temporada",
+      "modo": "T2",
+      "nombre": "Constante",
+      "subtitulo": "Participa en temporadas de Adivinación",
+      "metrica": "temporadas_t2",
+      "icono": "t2_constante",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t2_constante"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t2_constante"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 6,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t2_constante"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t2_constante"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 25,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t2_constante"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t2_puntaje",
+      "tipo": "temporada",
+      "modo": "T2",
+      "nombre": "Acumulador",
+      "subtitulo": "Junta puntos en modo Adivinación",
+      "metrica": "puntaje_t2",
+      "icono": "t2_puntaje",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 300,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t2_puntaje"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 1200,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t2_puntaje"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 4000,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t2_puntaje"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 10000,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t2_puntaje"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 25000,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t2_puntaje"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t2_empresas",
+      "tipo": "temporada",
+      "modo": "T2",
+      "nombre": "Conocedor",
+      "subtitulo": "Ordena bien empresas distintas",
+      "metrica": "empresas_adivinadas",
+      "icono": "t2_conocedor",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t2_conocedor"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 8,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t2_conocedor"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 15,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t2_conocedor"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 30,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t2_conocedor"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 60,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t2_conocedor"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t2_perfecta_racha",
+      "tipo": "temporada",
+      "modo": "T2",
+      "nombre": "Perfeccionista",
+      "subtitulo": "Encadena rondas perfectas",
+      "metrica": "racha_perfectas_t2",
+      "icono": "t2_perfeccionista",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t2_perfeccionista"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t2_perfeccionista"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t2_perfeccionista"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t2_perfeccionista"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 8,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t2_perfeccionista"
+          }
+        }
+      ]
+    }
+  ],
+  "T3": [
+    {
+      "clave": "t3_participa",
+      "tipo": "temporada",
+      "modo": "T3",
+      "nombre": "Presente",
+      "subtitulo": "Participa en temporadas de Predicción",
+      "metrica": "torneos",
+      "icono": "t3_presente",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t3_presente"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t3_presente"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 6,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t3_presente"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t3_presente"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 25,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t3_presente"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t3_correctas",
+      "tipo": "temporada",
+      "modo": "T3",
+      "nombre": "Oráculo",
+      "subtitulo": "Acierta la dirección de indicadores",
+      "metrica": "predicciones_acertadas",
+      "icono": "t3_oraculo",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t3_oraculo"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 6,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t3_oraculo"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 15,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t3_oraculo"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 40,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t3_oraculo"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 100,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t3_oraculo"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t3_perfectas",
+      "tipo": "temporada",
+      "modo": "T3",
+      "nombre": "Profeta",
+      "subtitulo": "Acierta todos los indicadores de una empresa",
+      "metrica": "predicciones_perfectas",
+      "icono": "t3_profeta",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t3_profeta"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t3_profeta"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t3_profeta"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t3_profeta"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 30,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t3_profeta"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t3_empresas",
+      "tipo": "temporada",
+      "modo": "T3",
+      "nombre": "Analista",
+      "subtitulo": "Predice sobre empresas distintas",
+      "metrica": "empresas_distintas",
+      "icono": "t3_analista",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t3_analista"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t3_analista"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t3_analista"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 8,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t3_analista"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t3_analista"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t3_racha",
+      "tipo": "temporada",
+      "modo": "T3",
+      "nombre": "Imparable",
+      "subtitulo": "Predice bien indicadores seguidos",
+      "metrica": "racha_t3",
+      "icono": "t3_racha",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t3_racha"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 6,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t3_racha"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 10,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t3_racha"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 18,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t3_racha"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 30,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t3_racha"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t3_podio",
+      "tipo": "temporada",
+      "modo": "T3",
+      "nombre": "Podio",
+      "subtitulo": "Termina en el top 3 de una temporada",
+      "metrica": "podios_t3",
+      "icono": "t3_podio",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t3_podio"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t3_podio"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 4,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t3_podio"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 7,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t3_podio"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t3_podio"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t3_participa_sost",
+      "tipo": "temporada",
+      "modo": "T3",
+      "nombre": "Constante",
+      "subtitulo": "Participa en temporadas de Predicción",
+      "metrica": "temporadas_t3",
+      "icono": "t3_constante",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t3_constante"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t3_constante"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 6,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t3_constante"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t3_constante"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 25,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t3_constante"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t3_puntaje",
+      "tipo": "temporada",
+      "modo": "T3",
+      "nombre": "Acumulador",
+      "subtitulo": "Junta puntos en modo Predicción",
+      "metrica": "puntaje_t3",
+      "icono": "t3_puntaje",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 300,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t3_puntaje"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 1200,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t3_puntaje"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 4000,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t3_puntaje"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 10000,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t3_puntaje"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 25000,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t3_puntaje"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t3_indicadores",
+      "tipo": "temporada",
+      "modo": "T3",
+      "nombre": "Especialista",
+      "subtitulo": "Acierta indicadores distintos",
+      "metrica": "indicadores_acertados",
+      "icono": "t3_especialista",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t3_especialista"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 8,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t3_especialista"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 15,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t3_especialista"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 30,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t3_especialista"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 60,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t3_especialista"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "t3_perfecta_racha",
+      "tipo": "temporada",
+      "modo": "T3",
+      "nombre": "Profeta",
+      "subtitulo": "Encadena empresas perfectas",
+      "metrica": "racha_perfectas_t3",
+      "icono": "t3_profeta_racha",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 40,
+            "impulsos": 15,
+            "icono": "t3_profeta_racha"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 80,
+            "impulsos": 35,
+            "icono": "t3_profeta_racha"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 150,
+            "impulsos": 70,
+            "icono": "t3_profeta_racha"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 280,
+            "impulsos": 140,
+            "icono": "t3_profeta_racha"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 8,
+          "recompensas": {
+            "exp": 500,
+            "impulsos": 280,
+            "icono": "t3_profeta_racha"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+@import 'katex/dist/katex.min.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+body {
+  @apply bg-graphite-950 text-ink font-sans antialiased;
+}
+
+.tnum { font-variant-numeric: tabular-nums; }

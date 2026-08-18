@@ -1,0 +1,33 @@
+{
+  "_comentario": "Indicadores propios de bancos (régimen distinto al IFRS corporativo). Se poblarán desde la API CMF Bancos. Los campos 'fuente_cmf' son tentativos: confirmar contra la respuesta real de la API antes de producción.",
+  "grupos": [
+    {
+      "grupo": "Situación (balance)",
+      "indicadores": [
+        { "clave": "colocaciones",   "nombre": "Colocaciones totales", "unidad": "MM$", "descripcion": "Cartera de créditos (préstamos a clientes).", "fuente_cmf": "estado_situacion.creditos_cuentas_cobrar" },
+        { "clave": "depositos",       "nombre": "Depósitos",            "unidad": "MM$", "descripcion": "Captaciones y obligaciones con clientes.",   "fuente_cmf": "estado_situacion.depositos" },
+        { "clave": "activos_bancarios","nombre": "Activos totales",     "unidad": "MM$", "descripcion": "Total de activos del banco.",               "fuente_cmf": "estado_situacion.total_activos" },
+        { "clave": "patrimonio_banco","nombre": "Patrimonio",           "unidad": "MM$", "descripcion": "Patrimonio del banco.",                     "fuente_cmf": "estado_situacion.patrimonio" }
+      ]
+    },
+    {
+      "grupo": "Resultados",
+      "indicadores": [
+        { "clave": "margen_interes",  "nombre": "Margen de interés neto", "unidad": "MM$", "descripcion": "Ingresos por intereses menos gastos por intereses.", "fuente_cmf": "estado_resultados.ingreso_neto_intereses" },
+        { "clave": "provisiones",     "nombre": "Gasto en provisiones",   "unidad": "MM$", "descripcion": "Provisiones por riesgo de crédito.",                 "fuente_cmf": "estado_resultados.provisiones" },
+        { "clave": "resultado_op",    "nombre": "Resultado operacional",  "unidad": "MM$", "descripcion": "Resultado antes de impuestos del giro.",             "fuente_cmf": "estado_resultados.resultado_operacional" },
+        { "clave": "utilidad_banco",  "nombre": "Utilidad del ejercicio", "unidad": "MM$", "descripcion": "Utilidad neta del período.",                         "fuente_cmf": "estado_resultados.utilidad" }
+      ]
+    },
+    {
+      "grupo": "Ratios",
+      "indicadores": [
+        { "clave": "roe",             "nombre": "ROE",                 "unidad": "%", "descripcion": "Rentabilidad sobre patrimonio.",                      "formula": "utilidad_banco / patrimonio_banco" },
+        { "clave": "roa",             "nombre": "ROA",                 "unidad": "%", "descripcion": "Rentabilidad sobre activos.",                          "formula": "utilidad_banco / activos_bancarios" },
+        { "clave": "morosidad",       "nombre": "Índice de morosidad", "unidad": "%", "descripcion": "Cartera vencida sobre colocaciones.",                  "fuente_cmf": "indicadores.morosidad" },
+        { "clave": "eficiencia",      "nombre": "Índice de eficiencia","unidad": "%", "descripcion": "Gastos de apoyo sobre ingreso operacional (menor es mejor).", "fuente_cmf": "indicadores.eficiencia" },
+        { "clave": "basilea",         "nombre": "Adecuación de capital (Basilea)", "unidad": "%", "descripcion": "Patrimonio efectivo sobre activos ponderados por riesgo.", "fuente_cmf": "indicadores.basilea" }
+      ]
+    }
+  ]
+}

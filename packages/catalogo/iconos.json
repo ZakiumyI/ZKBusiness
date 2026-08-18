@@ -1,0 +1,179 @@
+{
+  "_comentario": "Catálogo de íconos. PNG blanco en apps/web/public/iconos/<archivo>. El nivel (color) lo pinta la app según las misiones canjeadas de 'familia'.",
+  "niveles": [
+    {
+      "nivel": 1,
+      "nombre": "I",
+      "color": "#E5484D"
+    },
+    {
+      "nivel": 2,
+      "nombre": "II",
+      "color": "#F5B840"
+    },
+    {
+      "nivel": 3,
+      "nombre": "III",
+      "color": "#46A758"
+    },
+    {
+      "nivel": 4,
+      "nombre": "IV",
+      "color": "#4CC3E0"
+    },
+    {
+      "nivel": 5,
+      "nombre": "V",
+      "color": "#9B6DDA"
+    }
+  ],
+  "colorBloqueado": "#3A3F4A",
+  "iconos": [
+    {
+      "clave": "base",
+      "nombre": "Novato",
+      "archivo": "base.png",
+      "subtitulo": "Todos empiezan aquí"
+    },
+    {
+      "clave": "informado",
+      "nombre": "El Informado",
+      "archivo": "informado.png",
+      "subtitulo": "Lee noticias del mercado",
+      "familia": "lector"
+    },
+    {
+      "clave": "trader",
+      "nombre": "El Trader",
+      "archivo": "trader.png",
+      "subtitulo": "Ejecuta operaciones",
+      "familia": "operador"
+    },
+    {
+      "clave": "avaricioso",
+      "nombre": "El Avaricioso",
+      "archivo": "avaricioso.png",
+      "subtitulo": "Acumula efectivo",
+      "familia": "ahorrador"
+    },
+    {
+      "clave": "diversificado",
+      "nombre": "El Diversificado",
+      "archivo": "diversificado.png",
+      "subtitulo": "Opera empresas distintas",
+      "familia": "diversificado"
+    },
+    {
+      "clave": "rey",
+      "nombre": "El Rey",
+      "archivo": "rey.png",
+      "subtitulo": "Cierra ventas con ganancia",
+      "familia": "ganador"
+    },
+    {
+      "clave": "fiel",
+      "nombre": "El Fiel",
+      "archivo": "fiel.png",
+      "subtitulo": "Entra día a día",
+      "familia": "fiel"
+    },
+    {
+      "clave": "jugador",
+      "nombre": "El Jugador",
+      "archivo": "jugador.png",
+      "subtitulo": "Apuesta en Impulsos",
+      "familia": "jugador"
+    },
+    {
+      "clave": "vidente",
+      "nombre": "El Vidente",
+      "archivo": "vidente.png",
+      "subtitulo": "Acierta en Impulsos",
+      "familia": "vidente"
+    },
+    {
+      "clave": "observador",
+      "nombre": "El Observador",
+      "archivo": "observador.png",
+      "subtitulo": "Sigue empresas",
+      "familia": "observador"
+    },
+    {
+      "clave": "rentista",
+      "nombre": "El Rentista",
+      "archivo": "rentista.png",
+      "subtitulo": "Cobra dividendos",
+      "familia": "rentista"
+    },
+    {
+      "clave": "veterano",
+      "nombre": "El Veterano",
+      "archivo": "veterano.png",
+      "subtitulo": "Sube tu Nivel de Inversor",
+      "familia": "veterano"
+    },
+    {
+      "clave": "maestro",
+      "nombre": "El Maestro",
+      "archivo": "maestro.png",
+      "subtitulo": "Acumula Habilidad",
+      "familia": "maestro"
+    },
+    {
+      "clave": "competidor",
+      "nombre": "El Competidor",
+      "archivo": "competidor.png",
+      "subtitulo": "Participa en eventos",
+      "familia": "competidor"
+    },
+    {
+      "clave": "campeon",
+      "nombre": "El Campeón",
+      "archivo": "campeon.png",
+      "subtitulo": "Gana eventos",
+      "familia": "campeon"
+    },
+    {
+      "clave": "oraculo",
+      "nombre": "El Oráculo",
+      "archivo": "oraculo.png",
+      "subtitulo": "Acierta predicciones (T3)",
+      "familia": "oraculo"
+    },
+    {
+      "clave": "adivino",
+      "nombre": "El Adivino",
+      "archivo": "adivino.png",
+      "subtitulo": "Acierta adivinanzas (T2)",
+      "familia": "adivino"
+    },
+    {
+      "clave": "millonario",
+      "nombre": "El Millonario",
+      "archivo": "millonario.png",
+      "subtitulo": "Haz crecer tu cartera",
+      "familia": "millonario"
+    },
+    {
+      "clave": "liquidador",
+      "nombre": "El Liquidador",
+      "archivo": "liquidador.png",
+      "subtitulo": "Realiza ventas",
+      "familia": "liquidador"
+    },
+    {
+      "clave": "acumulador",
+      "nombre": "El Acumulador",
+      "archivo": "acumulador.png",
+      "subtitulo": "Realiza compras",
+      "familia": "acumulador"
+    },
+    {
+      "clave": "imparable",
+      "nombre": "El Imparable",
+      "archivo": "imparable.png",
+      "subtitulo": "Encadena aciertos en Impulsos",
+      "familia": "imparable"
+    }
+  ]
+}

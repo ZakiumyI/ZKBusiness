@@ -1,0 +1,136 @@
+{
+  "_comentario": "Misiones semanales SIN niveles. Completar TODAS da el bono 'Semana perfecta'.",
+  "misiones": [
+    {
+      "clave": "sem_operaciones",
+      "tipo": "semanal",
+      "nombre": "Movimiento de la semana",
+      "descripcion": "Haz 5 operaciones",
+      "metrica": "operaciones",
+      "objetivo": 5,
+      "recompensas": {
+        "exp": 30,
+        "impulsos": 15
+      }
+    },
+    {
+      "clave": "sem_lector",
+      "tipo": "semanal",
+      "nombre": "Al día",
+      "descripcion": "Lee 10 noticias",
+      "metrica": "noticias_leidas",
+      "objetivo": 10,
+      "recompensas": {
+        "exp": 30,
+        "impulsos": 15
+      }
+    },
+    {
+      "clave": "sem_impulsos",
+      "tipo": "semanal",
+      "nombre": "Pulso semanal",
+      "descripcion": "Juega 5 rondas de Impulsos",
+      "metrica": "impulsos_jugadas",
+      "objetivo": 5,
+      "recompensas": {
+        "exp": 30,
+        "impulsos": 15
+      }
+    },
+    {
+      "clave": "sem_conexion",
+      "tipo": "semanal",
+      "nombre": "Presente",
+      "descripcion": "Entra 3 días distintos",
+      "metrica": "dias_conectado",
+      "objetivo": 3,
+      "recompensas": {
+        "exp": 30,
+        "impulsos": 15
+      }
+    },
+    {
+      "clave": "sem_venta_ok",
+      "tipo": "semanal",
+      "nombre": "Buen cierre",
+      "descripcion": "Cierra 2 ventas con ganancia",
+      "metrica": "ventas_ganadoras",
+      "objetivo": 2,
+      "recompensas": {
+        "exp": 30,
+        "impulsos": 15
+      }
+    },
+    {
+      "clave": "sem_diversifica",
+      "tipo": "semanal",
+      "nombre": "Reparte",
+      "descripcion": "Opera 3 empresas distintas",
+      "metrica": "empresas_distintas",
+      "objetivo": 3,
+      "recompensas": {
+        "exp": 30,
+        "impulsos": 15
+      }
+    },
+    {
+      "clave": "sem_evento",
+      "tipo": "semanal",
+      "nombre": "Compite",
+      "descripcion": "Participa en un evento",
+      "metrica": "torneos",
+      "objetivo": 1,
+      "recompensas": {
+        "exp": 30,
+        "impulsos": 15
+      }
+    },
+    {
+      "clave": "sem_certero",
+      "tipo": "semanal",
+      "nombre": "Ojo fino",
+      "descripcion": "Acierta 3 Impulsos",
+      "metrica": "impulsos_aciertos",
+      "objetivo": 3,
+      "recompensas": {
+        "exp": 30,
+        "impulsos": 15
+      }
+    },
+    {
+      "clave": "sem_sigue",
+      "tipo": "semanal",
+      "nombre": "Vigila",
+      "descripcion": "Sigue 2 empresas",
+      "metrica": "empresas_seguidas",
+      "objetivo": 2,
+      "recompensas": {
+        "exp": 30,
+        "impulsos": 15
+      }
+    },
+    {
+      "clave": "sem_dividendo",
+      "tipo": "semanal",
+      "nombre": "Cosecha",
+      "descripcion": "Cobra 1 dividendo",
+      "metrica": "dividendos_cobrados",
+      "objetivo": 1,
+      "recompensas": {
+        "exp": 30,
+        "impulsos": 15
+      }
+    }
+  ],
+  "bono": {
+    "clave": "sem_bono_todas",
+    "tipo": "semanal_bono",
+    "nombre": "Semana perfecta",
+    "descripcion": "Completa TODAS las misiones semanales",
+    "recompensas": {
+      "exp": 400,
+      "impulsos": 250,
+      "icono": "semana_perfecta"
+    }
+  }
+}

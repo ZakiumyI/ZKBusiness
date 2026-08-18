@@ -1,0 +1,13 @@
+# Rotación de logs de ingesta de ZKB.
+# Instalar a nivel sistema:
+#   sudo cp zkb-ingesta.logrotate /etc/logrotate.d/zkb-ingesta
+# (o a nivel usuario vía cron; ver docs)
+/home/zakiumy/Escritorio/proyectos/ZKBusiness/logs/ingesta/*.log {
+    weekly
+    rotate 8
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}

@@ -1,0 +1,42 @@
+{
+  "_comentario": "Catálogo de misiones. tipo: diaria | permanente | pase. Recompensas posibles: exp, impulsos, habilidad, icono (clave del ícono que otorga/sube de nivel).",
+  "misiones": [
+
+    {
+      "clave": "operacion_diaria",
+      "tipo": "diaria",
+      "nombre": "Movimiento del día",
+      "descripcion": "Haz al menos una operación hoy.",
+      "metrica": "operaciones",
+      "objetivo": 1,
+      "recompensas": { "exp": 20, "impulsos": 10 }
+    },
+
+    {
+      "clave": "ahorrador",
+      "tipo": "permanente",
+      "nombre": "El Ahorrador",
+      "descripcion": "Acumula efectivo en tu cartera.",
+      "metrica": "efectivo_max",
+      "icono": "avaricioso",
+      "niveles": [
+        { "nivel": 1, "objetivo": 100000,   "recompensas": { "exp": 50,  "impulsos": 20 } },
+        { "nivel": 2, "objetivo": 500000,   "recompensas": { "exp": 100, "impulsos": 40 } },
+        { "nivel": 3, "objetivo": 1000000,  "recompensas": { "exp": 200, "impulsos": 80 } },
+        { "nivel": 4, "objetivo": 5000000,  "recompensas": { "exp": 400, "impulsos": 160 } },
+        { "nivel": 5, "objetivo": 10000000, "recompensas": { "exp": 800, "impulsos": 320 } }
+      ]
+    },
+
+    {
+      "clave": "pase_temporada_1",
+      "tipo": "pase",
+      "nombre": "Pase de temporada — Recompensa 1",
+      "descripcion": "Sube 3 niveles de Inversor durante el pase.",
+      "metrica": "niveles_subidos",
+      "objetivo": 3,
+      "recompensas": { "icono": "rey", "exp": 300 }
+    }
+
+  ]
+}

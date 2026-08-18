@@ -1,0 +1,32 @@
+# ==========================================================================
+# ZKBusiness — ingesta de datos (cron)
+# Instalar con:  crontab -e   (pega estas líneas)
+# o:             crontab /ruta/a/zkb_ingesta.crontab
+# --------------------------------------------------------------------------
+CRON_TZ=America/Santiago
+SHELL=/bin/bash
+
+# Precios: días hábiles (lun-vie) 18:30, tras el cierre de la bolsa de Santiago.
+# Es el más crítico: alimenta Impulsos y la resolución de eventos (que corre 05:00).
+30 18 * * 1-5  /home/zakiumy/Escritorio/proyectos/ZKBusiness/scripts/run_ingesta.sh precios
+
+# Dividendos: diario 19:00
+0 19 * * *     /home/zakiumy/Escritorio/proyectos/ZKBusiness/scripts/run_ingesta.sh dividendos
+
+# Estados financieros / hechos CMF: diario 19:30
+30 19 * * *    /home/zakiumy/Escritorio/proyectos/ZKBusiness/scripts/run_ingesta.sh noticias_cmf
+
+# Resumen de hechos: diario 19:45 (después de CMF)
+45 19 * * *    /home/zakiumy/Escritorio/proyectos/ZKBusiness/scripts/run_ingesta.sh resumen_hechos
+
+# Noticias macro (RSS): cada 3 horas
+0 */3 * * *    /home/zakiumy/Escritorio/proyectos/ZKBusiness/scripts/run_ingesta.sh noticias_macro
+
+# Canario de datos frescos: avisa si los precios no se actualizan.
+# Días hábiles a las 09:00. Con MAILTO configurado, cron te envía la alerta por correo.
+# Alternativa de alerta de escritorio: exporta ZKB_ALERT_CMD (ver docs).
+0 9 * * 1-5    /home/zakiumy/Escritorio/proyectos/ZKBusiness/scripts/canario.sh
+
+# Valores de bancos (API CMF Bancos): mensual, día 5 a las 06:00 (procesa el mes anterior).
+# Corre 1 vez al mes para respetar el límite de 10.000 llamadas/mes de la CMF.
+0 6 5 * *    /home/zakiumy/Escritorio/proyectos/ZKBusiness/scripts/run_bancos.sh

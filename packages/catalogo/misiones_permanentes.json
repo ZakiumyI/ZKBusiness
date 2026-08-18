@@ -1,0 +1,1105 @@
+{
+  "_comentario": "20 misiones permanentes. 5 niveles, escalado grande. Cada una da/sube un ícono.",
+  "misiones": [
+    {
+      "clave": "lector",
+      "tipo": "permanente",
+      "nombre": "El Informado",
+      "subtitulo": "Lee noticias del mercado",
+      "metrica": "noticias_leidas",
+      "icono": "informado",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "informado"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "informado"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 15,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "informado"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 50,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "informado"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 200,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "informado"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "operador",
+      "tipo": "permanente",
+      "nombre": "El Trader",
+      "subtitulo": "Ejecuta operaciones",
+      "metrica": "operaciones",
+      "icono": "trader",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "trader"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 20,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "trader"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 75,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "trader"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 250,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "trader"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 1000,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "trader"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "ahorrador",
+      "tipo": "permanente",
+      "nombre": "El Avaricioso",
+      "subtitulo": "Acumula efectivo",
+      "metrica": "efectivo_max",
+      "icono": "avaricioso",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 100000,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "avaricioso"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 500000,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "avaricioso"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 2000000,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "avaricioso"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 10000000,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "avaricioso"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 50000000,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "avaricioso"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "diversificado",
+      "tipo": "permanente",
+      "nombre": "El Diversificado",
+      "subtitulo": "Opera empresas distintas",
+      "metrica": "empresas_distintas",
+      "icono": "diversificado",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "diversificado"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 8,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "diversificado"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 15,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "diversificado"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 25,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "diversificado"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 40,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "diversificado"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "ganador",
+      "tipo": "permanente",
+      "nombre": "El Rey",
+      "subtitulo": "Cierra ventas con ganancia",
+      "metrica": "ventas_ganadoras",
+      "icono": "rey",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "rey"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 10,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "rey"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 30,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "rey"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 100,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "rey"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 400,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "rey"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "fiel",
+      "tipo": "permanente",
+      "nombre": "El Fiel",
+      "subtitulo": "Entra día a día",
+      "metrica": "dias_conectado",
+      "icono": "fiel",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "fiel"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 10,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "fiel"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 30,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "fiel"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 100,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "fiel"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 365,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "fiel"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "jugador",
+      "tipo": "permanente",
+      "nombre": "El Jugador",
+      "subtitulo": "Apuesta en Impulsos",
+      "metrica": "impulsos_jugadas",
+      "icono": "jugador",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "jugador"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 20,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "jugador"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 75,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "jugador"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 250,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "jugador"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 1000,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "jugador"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "vidente",
+      "tipo": "permanente",
+      "nombre": "El Vidente",
+      "subtitulo": "Acierta en Impulsos",
+      "metrica": "impulsos_aciertos",
+      "icono": "vidente",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "vidente"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 15,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "vidente"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 50,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "vidente"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 200,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "vidente"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 750,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "vidente"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "observador",
+      "tipo": "permanente",
+      "nombre": "El Observador",
+      "subtitulo": "Sigue empresas",
+      "metrica": "empresas_seguidas",
+      "icono": "observador",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "observador"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 8,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "observador"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 15,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "observador"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 25,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "observador"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 40,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "observador"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "rentista",
+      "tipo": "permanente",
+      "nombre": "El Rentista",
+      "subtitulo": "Cobra dividendos",
+      "metrica": "dividendos_cobrados",
+      "icono": "rentista",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "rentista"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "rentista"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 20,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "rentista"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 75,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "rentista"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 300,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "rentista"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "veterano",
+      "tipo": "permanente",
+      "nombre": "El Veterano",
+      "subtitulo": "Sube tu Nivel de Inversor",
+      "metrica": "nivel_inversor",
+      "icono": "veterano",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "veterano"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 15,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "veterano"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 30,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "veterano"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 50,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "veterano"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 100,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "veterano"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "maestro",
+      "tipo": "permanente",
+      "nombre": "El Maestro",
+      "subtitulo": "Acumula Habilidad",
+      "metrica": "habilidad",
+      "icono": "maestro",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 100,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "maestro"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 500,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "maestro"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 2000,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "maestro"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 8000,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "maestro"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 30000,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "maestro"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "competidor",
+      "tipo": "permanente",
+      "nombre": "El Competidor",
+      "subtitulo": "Participa en eventos",
+      "metrica": "torneos",
+      "icono": "competidor",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "competidor"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "competidor"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 15,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "competidor"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 40,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "competidor"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 100,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "competidor"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "campeon",
+      "tipo": "permanente",
+      "nombre": "El Campeón",
+      "subtitulo": "Gana eventos",
+      "metrica": "eventos_ganados",
+      "icono": "campeon",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "campeon"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "campeon"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 10,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "campeon"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 25,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "campeon"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 60,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "campeon"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "oraculo",
+      "tipo": "permanente",
+      "nombre": "El Oráculo",
+      "subtitulo": "Acierta predicciones (T3)",
+      "metrica": "predicciones_acertadas",
+      "icono": "oraculo",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "oraculo"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 10,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "oraculo"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 30,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "oraculo"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 100,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "oraculo"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 400,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "oraculo"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "adivino",
+      "tipo": "permanente",
+      "nombre": "El Adivino",
+      "subtitulo": "Acierta adivinanzas (T2)",
+      "metrica": "adivinanzas_correctas",
+      "icono": "adivino",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 3,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "adivino"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 10,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "adivino"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 30,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "adivino"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 100,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "adivino"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 400,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "adivino"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "millonario",
+      "tipo": "permanente",
+      "nombre": "El Millonario",
+      "subtitulo": "Haz crecer tu cartera",
+      "metrica": "cartera_valor_max",
+      "icono": "millonario",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 1000000,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "millonario"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 5000000,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "millonario"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 20000000,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "millonario"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 100000000,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "millonario"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 500000000,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "millonario"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "liquidador",
+      "tipo": "permanente",
+      "nombre": "El Liquidador",
+      "subtitulo": "Realiza ventas",
+      "metrica": "ventas",
+      "icono": "liquidador",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "liquidador"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 20,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "liquidador"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 75,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "liquidador"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 250,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "liquidador"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 1000,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "liquidador"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "acumulador",
+      "tipo": "permanente",
+      "nombre": "El Acumulador",
+      "subtitulo": "Realiza compras",
+      "metrica": "compras",
+      "icono": "acumulador",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 5,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "acumulador"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 20,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "acumulador"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 75,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "acumulador"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 250,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "acumulador"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 1000,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "acumulador"
+          }
+        }
+      ]
+    },
+    {
+      "clave": "imparable",
+      "tipo": "permanente",
+      "nombre": "El Imparable",
+      "subtitulo": "Encadena aciertos en Impulsos",
+      "metrica": "impulsos_racha",
+      "icono": "imparable",
+      "niveles": [
+        {
+          "nivel": 1,
+          "objetivo": 2,
+          "recompensas": {
+            "exp": 50,
+            "impulsos": 20,
+            "icono": "imparable"
+          }
+        },
+        {
+          "nivel": 2,
+          "objetivo": 4,
+          "recompensas": {
+            "exp": 120,
+            "impulsos": 50,
+            "icono": "imparable"
+          }
+        },
+        {
+          "nivel": 3,
+          "objetivo": 7,
+          "recompensas": {
+            "exp": 300,
+            "impulsos": 120,
+            "icono": "imparable"
+          }
+        },
+        {
+          "nivel": 4,
+          "objetivo": 12,
+          "recompensas": {
+            "exp": 700,
+            "impulsos": 300,
+            "icono": "imparable"
+          }
+        },
+        {
+          "nivel": 5,
+          "objetivo": 20,
+          "recompensas": {
+            "exp": 1500,
+            "impulsos": 700,
+            "icono": "imparable"
+          }
+        }
+      ]
+    }
+  ]
+}

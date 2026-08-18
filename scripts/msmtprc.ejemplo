@@ -1,0 +1,22 @@
+# ~/.msmtprc  — reenvío de correo a Gmail para alertas de ZKB
+# IMPORTANTE:
+#   - Reemplaza APP_PASSWORD_AQUI por una CONTRASEÑA DE APLICACIÓN de Gmail
+#     (NO tu contraseña normal). Requiere 2FA activado en la cuenta.
+#   - Guarda este archivo como ~/.msmtprc y ponle permisos 600:
+#         chmod 600 ~/.msmtprc
+#     (msmtp se niega a usarlo si es legible por otros)
+
+defaults
+auth           on
+tls            on
+tls_trust_file /etc/ssl/certs/ca-certificates.crt
+logfile        ~/.msmtp.log
+
+account        gmail
+host           smtp.gmail.com
+port           587
+from           cbustosanriquez@gmail.com
+user           cbustosanriquez@gmail.com
+password       APP_PASSWORD_AQUI
+
+account default : gmail
